@@ -1,0 +1,11 @@
+/* Use the supplied profile portrait and project screenshots. */
+.hero-portrait{position:absolute;width:238px;height:318px;object-fit:cover;object-position:center 34%;right:89px;top:56px;z-index:2;border:8px solid var(--paper);border-radius:48% 48% 22px 22px;box-shadow:0 20px 40px #40344b30;transform:rotate(4deg)}
+.project-has-image{background:#302c3a;isolation:isolate}
+.project-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0}
+.project-has-image::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(35,30,43,.82),rgba(35,30,43,.08) 72%);pointer-events:none}
+.project-has-image .visual-kicker,.project-has-image .visual-title,.project-has-image .visual-subtitle{color:#fffaf1;text-shadow:0 1px 8px #211d2b75}
+.project-has-image .visual-link{color:#332d38}
+.project-has-image .study-window,.project-has-image .paw-illustration,.project-has-image .canvas-sun,.project-has-image .canvas-wave{display:none}
+.visual-pawpal .project-image{object-position:center 42%}
+@media(max-width:850px){.hero-portrait{width:205px;height:274px;right:calc(50% - 118px);top:54px}}
+@media(max-width:640px){.hero-portrait{width:158px;height:212px;right:calc(50% - 92px);top:39px;border-width:6px}}
